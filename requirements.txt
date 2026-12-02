@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+sqlalchemy
+psycopg2-binary
+firebase-admin
+google-genai
+python-multipart
